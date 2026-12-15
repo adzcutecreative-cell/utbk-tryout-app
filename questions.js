@@ -22,7 +22,7 @@ const SUBTESTS = [
           "47"
         ],
         "answer": 2,
-        "a": 1.0,
+        "a": 1,
         "b": -0.8,
         "c": 0.2,
         "explanation": "Selisihnya berturut-turut +4, +6, +8, dan +10. Selisih berikutnya +12, sehingga 31 + 12 = 43."
@@ -82,7 +82,21 @@ const SUBTESTS = [
         "a": 1.2,
         "b": 0.1,
         "c": 0.2,
-        "explanation": "Sebanyak 150 dari 200 responden, atau 75%, membawa botol isi ulang. Data hanya mendukung kesimpulan tentang responden survei, bukan sebab-akibat atau generalisasi yang lebih luas."
+        "explanation": "Sebanyak 150 dari 200 responden, atau 75%, membawa botol isi ulang. Data hanya mendukung kesimpulan tentang responden survei, bukan sebab-akibat atau generalisasi yang lebih luas.",
+        "visual": {
+          "type": "bar",
+          "title": "Hasil survei 200 siswa Sekolah X",
+          "labels": [
+            "Membawa botol isi ulang",
+            "Membeli air kemasan"
+          ],
+          "values": [
+            150,
+            50
+          ],
+          "yLabel": "jumlah siswa",
+          "alt": "Diagram batang: 150 siswa membawa botol isi ulang dan 50 siswa membeli air kemasan dari total 200 responden."
+        }
       },
       {
         "id": "pu-005",
@@ -150,7 +164,7 @@ const SUBTESTS = [
           "peta : perjalanan"
         ],
         "answer": 1,
-        "a": 1.0,
+        "a": 1,
         "b": -0.3,
         "c": 0.2,
         "explanation": "Termometer mengukur suhu, sedangkan barometer mengukur tekanan udara. Pasangan lain tidak menunjukkan hubungan alat ukur dan besaran yang diukur."
@@ -191,7 +205,22 @@ const SUBTESTS = [
         "a": 1.2,
         "b": 0.2,
         "c": 0.2,
-        "explanation": "Perbandingan kedua kelompok menunjukkan rata-rata pertumbuhan kelompok bercahaya cukup lebih tinggi. Kesimpulan harus dibatasi pada percobaan tersebut dan tidak menyatakan cahaya sebagai satu-satunya faktor."
+        "explanation": "Perbandingan kedua kelompok menunjukkan rata-rata pertumbuhan kelompok bercahaya cukup lebih tinggi. Kesimpulan harus dibatasi pada percobaan tersebut dan tidak menyatakan cahaya sebagai satu-satunya faktor.",
+        "visual": {
+          "type": "bar",
+          "title": "Rata-rata tinggi bibit setelah percobaan",
+          "labels": [
+            "Cahaya cukup",
+            "Cahaya redup"
+          ],
+          "values": [
+            12,
+            7
+          ],
+          "unit": " cm",
+          "yLabel": "tinggi rata-rata (cm)",
+          "alt": "Diagram batang: bibit dengan cahaya cukup tumbuh rata-rata 12 cm, bibit cahaya redup 7 cm, jumlah air sama."
+        }
       },
       {
         "id": "pu-010",
@@ -241,8 +270,8 @@ const SUBTESTS = [
           "Tidak ada kesimpulan yang dapat ditarik."
         ],
         "answer": 1,
-        "a": 1.0,
-        "b": 0.0,
+        "a": 1,
+        "b": 0,
         "c": 0.2,
         "explanation": "Kontrapositif premis pertama adalah: jika jalan tidak licin, maka tidak hujan deras. Premis kedua menyatakan jalan tidak licin, sehingga kesimpulannya tidak hujan deras."
       },
@@ -263,7 +292,19 @@ const SUBTESTS = [
         "a": 1.1,
         "b": 0.2,
         "c": 0.2,
-        "explanation": "D berada paling kiri. A tepat di kiri B dan C tepat di kanan B membentuk rangkaian A-B-C, sehingga urutannya D-A-B-C."
+        "explanation": "D berada paling kiri. A tepat di kiri B dan C tepat di kanan B membentuk rangkaian A-B-C, sehingga urutannya D-A-B-C.",
+        "visual": {
+          "type": "seating",
+          "seats": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "caption": "Empat kursi berjajar — kiri ke kanan",
+          "note": "Petunjuk: A tepat di kiri B · C tepat di kanan B · D paling kiri",
+          "alt": "Diagram empat kursi kosong berjajar dari kiri ke kanan dengan petunjuk posisi A, B, C, dan D."
+        }
       },
       {
         "id": "pu-014",
@@ -331,7 +372,7 @@ const SUBTESTS = [
           "Tidak dapat ditarik kesimpulan tentang jas Dito."
         ],
         "answer": 0,
-        "a": 1.0,
+        "a": 1,
         "b": 0.1,
         "c": 0.2,
         "explanation": "Memakai jas adalah syarat perlu untuk boleh masuk laboratorium. Karena Dito boleh masuk, syarat perlu itu harus terpenuhi, yaitu Dito memakai jas laboratorium."
@@ -391,7 +432,29 @@ const SUBTESTS = [
         "a": 1.3,
         "b": 0.5,
         "c": 0.2,
-        "explanation": "D tepat sebelum A, A sebelum B, dan B sebelum C. Rangkaian lengkapnya D-A-B-C."
+        "explanation": "D tepat sebelum A, A sebelum B, dan B sebelum C. Rangkaian lengkapnya D-A-B-C.",
+        "visual": {
+          "type": "table",
+          "title": "Jadwal presentasi Senin–Kamis",
+          "head": [
+            "Hari",
+            "Senin",
+            "Selasa",
+            "Rabu",
+            "Kamis"
+          ],
+          "rows": [
+            [
+              "Penyaji",
+              "?",
+              "?",
+              "?",
+              "?"
+            ]
+          ],
+          "caption": "Petunjuk: A sebelum B · C sesudah B · D tepat sebelum A",
+          "alt": "Tabel jadwal presentasi Senin sampai Kamis yang masih kosong, dengan petunjuk urutan A, B, C, dan D."
+        }
       },
       {
         "id": "pu-020",
@@ -405,7 +468,7 @@ const SUBTESTS = [
           "Mesin bekerja",
           "mesin pasti bekerja"
         ],
-        "a": 1.0,
+        "a": 1,
         "b": -0.3,
         "c": 0,
         "explanation": "Premis berbentuk jika P maka Q dan P benar. Dengan modus ponens, Q benar, yaitu mesin bekerja."
@@ -425,9 +488,19 @@ const SUBTESTS = [
         ],
         "answer": 1,
         "a": 1.1,
-        "b": 0.0,
+        "b": 0,
         "c": 0.2,
-        "explanation": "Setelah diskon 20%, harga menjadi Rp160.000,00. Diskon tambahan 10% mengurangi Rp16.000,00, sehingga harga akhir Rp144.000,00."
+        "explanation": "Setelah diskon 20%, harga menjadi Rp160.000,00. Diskon tambahan 10% mengurangi Rp16.000,00, sehingga harga akhir Rp144.000,00.",
+        "visual": {
+          "type": "flow",
+          "steps": [
+            "Harga awal Rp200.000",
+            "Diskon 20%",
+            "Diskon tambahan 10%",
+            "Harga bayar = ?"
+          ],
+          "alt": "Alur harga tas 200 ribu rupiah yang mendapat diskon 20 persen lalu diskon tambahan 10 persen."
+        }
       },
       {
         "id": "pu-022",
@@ -465,7 +538,25 @@ const SUBTESTS = [
         "a": 0.8,
         "b": -0.8,
         "c": 0.2,
-        "explanation": "Jumlah bagian perbandingan 2 + 5 = 7. Volume sirup adalah 2/7 × 35 = 10 liter."
+        "explanation": "Jumlah bagian perbandingan 2 + 5 = 7. Volume sirup adalah 2/7 × 35 = 10 liter.",
+        "visual": {
+          "type": "ratio",
+          "title": "Perbandingan campuran sirup dan air",
+          "totalLabel": "total campuran 35 liter",
+          "parts": [
+            {
+              "label": "Sirup",
+              "value": 2,
+              "color": "#C0392B"
+            },
+            {
+              "label": "Air",
+              "value": 5,
+              "color": "#3E7CB1"
+            }
+          ],
+          "alt": "Batang perbandingan sirup berbanding air sama dengan 2 berbanding 5, total campuran 35 liter."
+        }
       },
       {
         "id": "pu-024",
@@ -484,7 +575,17 @@ const SUBTESTS = [
         "a": 1.2,
         "b": 0.3,
         "c": 0.2,
-        "explanation": "Kecepatan relatifnya 60 + 40 = 100 km/jam. Waktu bertemu 180 : 100 = 1,8 jam, yaitu 1 jam 48 menit."
+        "explanation": "Kecepatan relatifnya 60 + 40 = 100 km/jam. Waktu bertemu 180 : 100 = 1,8 jam, yaitu 1 jam 48 menit.",
+        "visual": {
+          "type": "distance",
+          "title": "Dua kendaraan saling mendekat",
+          "leftLabel": "Kendaraan pertama",
+          "leftSpeed": "60 km/jam →",
+          "rightLabel": "Kendaraan kedua",
+          "rightSpeed": "← 40 km/jam",
+          "total": "jarak awal 180 km",
+          "alt": "Diagram dua kendaraan berjarak 180 kilometer bergerak saling mendekat dengan kecepatan 60 dan 40 kilometer per jam."
+        }
       },
       {
         "id": "pu-025",
@@ -500,10 +601,27 @@ const SUBTESTS = [
           "2/5"
         ],
         "answer": 4,
-        "a": 1.0,
+        "a": 1,
         "b": -0.2,
         "c": 0.2,
-        "explanation": "Ada 4 kelereng merah dari total 10 kelereng, sehingga peluangnya 4/10 = 2/5."
+        "explanation": "Ada 4 kelereng merah dari total 10 kelereng, sehingga peluangnya 4/10 = 2/5.",
+        "visual": {
+          "type": "marbles",
+          "title": "Isi kantong kelereng",
+          "groups": [
+            {
+              "label": "Merah",
+              "count": 4,
+              "color": "#C0392B"
+            },
+            {
+              "label": "Biru",
+              "count": 6,
+              "color": "#3E7CB1"
+            }
+          ],
+          "alt": "Gambar kantong berisi 4 kelereng merah dan 6 kelereng biru."
+        }
       },
       {
         "id": "pu-026",
@@ -522,7 +640,36 @@ const SUBTESTS = [
         "a": 1.3,
         "b": 0.4,
         "c": 0.2,
-        "explanation": "Jumlahnya 10/2 × (2×5 + 9×3) = 5 × 37 = 185."
+        "explanation": "Jumlahnya 10/2 × (2×5 + 9×3) = 5 × 37 = 185.",
+        "visual": {
+          "type": "bar",
+          "title": "Barisan aritmetika: suku pertama 5, beda 3",
+          "labels": [
+            "U1",
+            "U2",
+            "U3",
+            "U4",
+            "U5",
+            "U6",
+            "U7",
+            "U8",
+            "U9",
+            "U10"
+          ],
+          "values": [
+            5,
+            8,
+            11,
+            14,
+            17,
+            20,
+            23,
+            26,
+            29,
+            32
+          ],
+          "alt": "Diagram batang sepuluh suku pertama barisan aritmetika mulai 5 dengan beda 3, berakhir 32."
+        }
       },
       {
         "id": "pu-027",
@@ -574,7 +721,30 @@ const SUBTESTS = [
         "a": 1.2,
         "b": 0.5,
         "c": 0,
-        "explanation": "Kenaikan Februari 20 dari 80 = 25%. Penurunan Maret 10 dari 100 = 10%. April tertinggi dengan 110 unit. Total penjualan 380 unit, sehingga rata-ratanya 95 unit, bukan 100 unit."
+        "explanation": "Kenaikan Februari 20 dari 80 = 25%. Penurunan Maret 10 dari 100 = 10%. April tertinggi dengan 110 unit. Total penjualan 380 unit, sehingga rata-ratanya 95 unit, bukan 100 unit.",
+        "visual": {
+          "type": "line",
+          "title": "Penjualan toko Januari–April",
+          "labels": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr"
+          ],
+          "series": [
+            {
+              "name": "unit terjual",
+              "values": [
+                80,
+                100,
+                90,
+                110
+              ]
+            }
+          ],
+          "showValues": true,
+          "alt": "Grafik garis penjualan toko: Januari 80, Februari 100, Maret 90, April 110 unit."
+        }
       },
       {
         "id": "pu-029",
@@ -610,7 +780,16 @@ const SUBTESTS = [
         "a": 1.2,
         "b": 0.2,
         "c": 0.2,
-        "explanation": "Jika lebar x, panjang x + 4. Keliling 2(x + x + 4) = 36 menghasilkan x = 7, sehingga panjang 11 cm dan luas 7 × 11 = 77 cm²."
+        "explanation": "Jika lebar x, panjang x + 4. Keliling 2(x + x + 4) = 36 menghasilkan x = 7, sehingga panjang 11 cm dan luas 7 × 11 = 77 cm².",
+        "visual": {
+          "type": "shape",
+          "kind": "rect",
+          "title": "Persegi panjang",
+          "top": "panjang = lebar + 4 cm",
+          "side": "lebar",
+          "bottom": "keliling = 36 cm",
+          "alt": "Gambar persegi panjang dengan panjang sama dengan lebar ditambah 4 sentimeter dan keliling 36 sentimeter."
+        }
       }
     ]
   },
@@ -635,10 +814,16 @@ const SUBTESTS = [
           "tidak peduli terhadap risiko"
         ],
         "answer": 1,
-        "a": 1.0,
+        "a": 1,
         "b": -0.8,
         "c": 0.2,
-        "explanation": "Konteks permukiman di dataran rendah menunjukkan warga mudah terkena dampak banjir rob, sehingga “rentan” berarti mudah terkena dampak."
+        "explanation": "Konteks permukiman di dataran rendah menunjukkan warga mudah terkena dampak banjir rob, sehingga “rentan” berarti mudah terkena dampak.",
+        "visual": {
+          "type": "scene",
+          "name": "rob",
+          "title": "Permukiman pesisir dan banjir rob",
+          "alt": "Diagram penampang pesisir: laut saat pasang, tanggul, rumah yang ditinggikan, dan tanah yang turun karena air tanah dipompa."
+        }
       },
       {
         "id": "ppu-002",
@@ -749,7 +934,7 @@ const SUBTESTS = [
           "Akibatnya"
         ],
         "answer": 4,
-        "a": 1.0,
+        "a": 1,
         "b": -0.3,
         "c": 0.2,
         "explanation": "Penurunan daya beli merupakan akibat kenaikan harga bahan pokok, sehingga penghubung yang tepat adalah “akibatnya”."
@@ -771,7 +956,17 @@ const SUBTESTS = [
         "a": 1.1,
         "b": -0.1,
         "c": 0.2,
-        "explanation": "Seluruh rincian tentang kunjungan, koleksi, dan peminjaman gratis mendukung gagasan bahwa perpustakaan keliling memperluas akses bacaan masyarakat desa."
+        "explanation": "Seluruh rincian tentang kunjungan, koleksi, dan peminjaman gratis mendukung gagasan bahwa perpustakaan keliling memperluas akses bacaan masyarakat desa.",
+        "visual": {
+          "type": "flow",
+          "title": "Layanan perpustakaan keliling",
+          "steps": [
+            "Kunjungan tiap 2 minggu",
+            "Buku anak, pertanian, kesehatan",
+            "Pinjam tanpa biaya"
+          ],
+          "alt": "Alur layanan perpustakaan keliling: kunjungan tiap dua minggu, koleksi buku anak pertanian dan kesehatan, peminjaman tanpa biaya."
+        }
       },
       {
         "id": "ppu-009",
@@ -844,8 +1039,8 @@ const SUBTESTS = [
           "tifa — Aceh"
         ],
         "answer": 2,
-        "a": 1.0,
-        "b": 0.0,
+        "a": 1,
+        "b": 0,
         "c": 0.2,
         "explanation": "Sasando berasal dari Nusa Tenggara Timur, khususnya Pulau Rote. Pasangan lain tidak sesuai dengan daerah asal alat musiknya."
       },
@@ -880,7 +1075,12 @@ const SUBTESTS = [
         "a": 1.1,
         "b": 0.2,
         "c": 0,
-        "explanation": "Bacaan menyatakan pasar buka sampai pukul 12.00, ditempati 120 pedagang, dan menyediakan parkir sepeda. Pembayaran digital hanya diterima sebagian pedagang, bukan semua."
+        "explanation": "Bacaan menyatakan pasar buka sampai pukul 12.00, ditempati 120 pedagang, dan menyediakan parkir sepeda. Pembayaran digital hanya diterima sebagian pedagang, bukan semua.",
+        "visual": {
+          "type": "scene",
+          "name": "pasarPeta",
+          "alt": "Denah Pasar Tradisional Melati: los 120 pedagang, buka pukul 05.00 sampai 12.00, area parkir sepeda di sisi timur."
+        }
       },
       {
         "id": "ppu-014",
@@ -899,7 +1099,13 @@ const SUBTESTS = [
         "a": 1.4,
         "b": 0.6,
         "c": 0.2,
-        "explanation": "Bacaan membahas fungsi ekologis mangrove, dampak penebangannya, dan manfaat pemulihannya bagi lingkungan serta masyarakat."
+        "explanation": "Bacaan membahas fungsi ekologis mangrove, dampak penebangannya, dan manfaat pemulihannya bagi lingkungan serta masyarakat.",
+        "visual": {
+          "type": "scene",
+          "name": "mangrove",
+          "title": "Mangrove melindungi pesisir",
+          "alt": "Diagram hutan mangrove: akar napas, akar penahan sedimen, lumpur miskin oksigen, dan karbon biru yang tersimpan."
+        }
       },
       {
         "id": "ppu-015",
@@ -918,7 +1124,31 @@ const SUBTESTS = [
         "a": 1.2,
         "b": 0.4,
         "c": 0.2,
-        "explanation": "Bacaan secara eksplisit menyatakan hari kedua diisi pertunjukan tari tradisional."
+        "explanation": "Bacaan secara eksplisit menyatakan hari kedua diisi pertunjukan tari tradisional.",
+        "visual": {
+          "type": "table",
+          "title": "Jadwal Festival Budaya Desa Sukamaju",
+          "head": [
+            "Hari",
+            "Kegiatan"
+          ],
+          "rows": [
+            [
+              "Hari pertama",
+              "Pameran kerajinan"
+            ],
+            [
+              "Hari kedua",
+              "?"
+            ],
+            [
+              "Hari ketiga",
+              "Lomba kuliner pangan lokal"
+            ]
+          ],
+          "caption": "Stan khusus pelaku usaha kecil tersedia selama festival.",
+          "alt": "Tabel jadwal festival tiga hari: hari pertama pameran kerajinan, hari kedua ditanyakan, hari ketiga lomba kuliner."
+        }
       },
       {
         "id": "ppu-016",
@@ -934,7 +1164,7 @@ const SUBTESTS = [
           "dikelola oleh pemerintah"
         ],
         "answer": 1,
-        "a": 1.0,
+        "a": 1,
         "b": 0.1,
         "c": 0.2,
         "explanation": "Konteks pemberian kesempatan yang sama kepada perempuan, penyandang disabilitas, dan warga lanjut usia menunjukkan “inklusif” berarti melibatkan berbagai kelompok secara setara."
@@ -1020,7 +1250,7 @@ const SUBTESTS = [
           "Benar",
           "Salah"
         ],
-        "a": 1.0,
+        "a": 1,
         "b": -0.3,
         "c": 0,
         "explanation": "“Di mana” dan “ke sekolah” ditulis terpisah karena “di” dan “ke” berfungsi sebagai kata depan. Awalan “di-” pada “dimakan” ditulis serangkai. Bentuk baku untuk “antar kota” adalah “antarkota”."
@@ -1051,7 +1281,17 @@ const SUBTESTS = [
         "a": 1.1,
         "b": -0.6,
         "c": 0.2,
-        "explanation": "Seluruh kalimat membahas layanan perpustakaan keliling yang memberi akses bacaan bagi warga desa, sehingga judul tersebut mencakup gagasan utama tanpa terlalu sempit atau meluas."
+        "explanation": "Seluruh kalimat membahas layanan perpustakaan keliling yang memberi akses bacaan bagi warga desa, sehingga judul tersebut mencakup gagasan utama tanpa terlalu sempit atau meluas.",
+        "visual": {
+          "type": "flow",
+          "title": "Perpustakaan keliling di balai desa",
+          "steps": [
+            "Berhenti tiap Sabtu",
+            "Anak: buku cerita",
+            "Dewasa: majalah pertanian"
+          ],
+          "alt": "Alur perpustakaan keliling yang berhenti tiap Sabtu di balai desa, anak meminjam buku cerita dan orang dewasa membaca majalah pertanian."
+        }
       },
       {
         "id": "pbm-002",
@@ -1086,7 +1326,7 @@ const SUBTESTS = [
           "wasit menunda pertandingan hingga besok"
         ],
         "answer": 3,
-        "a": 1.0,
+        "a": 1,
         "b": -0.7,
         "c": 0.2,
         "explanation": "Kata 'karena' menuntut alasan pertandingan dapat dilanjutkan; drainase yang baik menjelaskan lapangan tetap layak digunakan meski hujan deras."
@@ -1144,7 +1384,7 @@ const SUBTESTS = [
         ],
         "answer": 2,
         "a": 1.2,
-        "b": 0.0,
+        "b": 0,
         "c": 0.2,
         "explanation": "Kata 'untuk' menunjukkan tujuan pemisahan, yaitu pengolahan menjadi kompos, sesuai hubungan makna kedua kalimat asal."
       },
@@ -1181,7 +1421,7 @@ const SUBTESTS = [
           "2-1-4-3"
         ],
         "answer": 0,
-        "a": 1.0,
+        "a": 1,
         "b": -0.5,
         "c": 0.2,
         "explanation": "Prosedur dimulai dengan menyiapkan wadah (3), memasukkan bahan (2), menutup dan mengaduk (1), lalu kompos siap digunakan (4)."
@@ -1201,7 +1441,7 @@ const SUBTESTS = [
         ],
         "answer": 3,
         "a": 0.9,
-        "b": -1.0,
+        "b": -1,
         "c": 0.2,
         "explanation": "Kalimat (4) membahas warna cat, sedangkan kalimat lain membahas cara menghemat air, sehingga kalimat (4) merusak kepaduan paragraf."
       },
@@ -1219,7 +1459,7 @@ const SUBTESTS = [
           "Memeriksa dokumen itu petugas dengan cermat."
         ],
         "answer": 2,
-        "a": 1.0,
+        "a": 1,
         "b": -0.4,
         "c": 0.2,
         "explanation": "Dalam kalimat pasif, objek 'dokumen itu' menjadi subjek dan predikat berubah menjadi 'diperiksa', sedangkan pelaku 'petugas' tetap disebutkan."
@@ -1380,7 +1620,7 @@ const SUBTESTS = [
           "Benar",
           "Salah"
         ],
-        "a": 1.0,
+        "a": 1,
         "b": -0.2,
         "c": 0,
         "explanation": "Nama hari memakai huruf kapital dan kata depan 'di' ditulis terpisah. Kalimat tanya diakhiri tanda tanya, bukan titik, sehingga 'dirumah' tidak baku."
@@ -1416,7 +1656,17 @@ const SUBTESTS = [
         "a": 1.2,
         "b": 0.1,
         "c": 0,
-        "explanation": "Kalimat pertama adalah gagasan utama tentang manfaat pohon kota; kalimat berikutnya adalah penjelas. Paragraf tidak membahas cara menanam dan manfaatnya tidak hanya menahan air."
+        "explanation": "Kalimat pertama adalah gagasan utama tentang manfaat pohon kota; kalimat berikutnya adalah penjelas. Paragraf tidak membahas cara menanam dan manfaatnya tidak hanya menahan air.",
+        "visual": {
+          "type": "flow",
+          "title": "Manfaat pohon di kawasan kota",
+          "steps": [
+            "Tajuk pohon",
+            "Menyejukkan udara, menyerap debu",
+            "Akar menahan air hujan"
+          ],
+          "alt": "Diagram manfaat pohon kota: tajuk menyejukkan udara dan menyerap debu, akar menahan air hujan sehingga genangan berkurang."
+        }
       },
       {
         "id": "pbm-019",
@@ -1472,10 +1722,35 @@ const SUBTESTS = [
           "11/12"
         ],
         "answer": 1,
-        "a": 1.0,
+        "a": 1,
         "b": -0.5,
         "c": 0.2,
-        "explanation": "Samakan penyebut menjadi 12: 9/12 + 10/12 − 4/12 = 15/12 = 5/4."
+        "explanation": "Samakan penyebut menjadi 12: 9/12 + 10/12 − 4/12 = 15/12 = 5/4.",
+        "visual": {
+          "type": "fraction",
+          "title": "Pecahan sebagai bagian dari satu keseluruhan",
+          "parts": [
+            {
+              "label": "3/4",
+              "num": 3,
+              "den": 4,
+              "color": "#8FA83A"
+            },
+            {
+              "label": "5/6",
+              "num": 5,
+              "den": 6,
+              "color": "#E07A3F"
+            },
+            {
+              "label": "1/3",
+              "num": 1,
+              "den": 3,
+              "color": "#3E7CB1"
+            }
+          ],
+          "alt": "Batang pecahan menunjukkan tiga per empat, lima per enam, dan satu per tiga dari keseluruhan yang sama."
+        }
       },
       {
         "id": "pk-002",
@@ -1510,7 +1785,7 @@ const SUBTESTS = [
           "35"
         ],
         "answer": 1,
-        "a": 1.0,
+        "a": 1,
         "b": -0.4,
         "c": 0.2,
         "explanation": "log₂ 8 = 3 karena 2³ = 8, dan log₃ 27 = 3 karena 3³ = 27, sehingga jumlahnya 6."
@@ -1532,7 +1807,26 @@ const SUBTESTS = [
         "a": 1.2,
         "b": 0.2,
         "c": 0.2,
-        "explanation": "Beda barisan b = (32 − 17)/(10 − 5) = 3 dan suku pertama a = 17 − 4·3 = 5, sehingga U₂₀ = 5 + 19·3 = 62."
+        "explanation": "Beda barisan b = (32 − 17)/(10 − 5) = 3 dan suku pertama a = 17 − 4·3 = 5, sehingga U₂₀ = 5 + 19·3 = 62.",
+        "visual": {
+          "type": "line",
+          "title": "Suku-suku barisan aritmetika yang diketahui",
+          "labels": [
+            "suku ke-5",
+            "suku ke-10"
+          ],
+          "series": [
+            {
+              "name": "nilai suku",
+              "values": [
+                17,
+                32
+              ]
+            }
+          ],
+          "showValues": true,
+          "alt": "Grafik dua titik barisan aritmetika: suku kelima 17 dan suku kesepuluh 32."
+        }
       },
       {
         "id": "pk-005",
@@ -1589,7 +1883,16 @@ const SUBTESTS = [
         "a": 1.3,
         "b": 0.4,
         "c": 0.2,
-        "explanation": "Titik puncak berada di x = 6/2 = 3 dan f(3) = 9 − 18 + 5 = −4, yang merupakan nilai minimum karena koefisien x² positif."
+        "explanation": "Titik puncak berada di x = 6/2 = 3 dan f(3) = 9 − 18 + 5 = −4, yang merupakan nilai minimum karena koefisien x² positif.",
+        "visual": {
+          "type": "parabola",
+          "title": "Grafik f(x) = x² − 6x + 5",
+          "a": 1,
+          "b": -6,
+          "c": 5,
+          "label": "Titik terendah parabola adalah nilai minimum fungsi.",
+          "alt": "Grafik parabola f x sama dengan x kuadrat dikurangi 6x ditambah 5, membuka ke atas dengan satu titik minimum."
+        }
       },
       {
         "id": "pk-008",
@@ -1608,7 +1911,17 @@ const SUBTESTS = [
         "a": 0.9,
         "b": -0.8,
         "c": 0.2,
-        "explanation": "2x − 3 < 7 setara dengan 2x < 10, sehingga x < 5."
+        "explanation": "2x − 3 < 7 setara dengan 2x < 10, sehingga x < 5.",
+        "visual": {
+          "type": "numberline",
+          "title": "Penyelesaian 2x − 3 < 7 pada garis bilangan",
+          "min": -2,
+          "max": 9,
+          "shadeTo": 5,
+          "openAt": 5,
+          "label": "daerah penyelesaian diarsir hijau",
+          "alt": "Garis bilangan dengan daerah di kiri 5 diarsir dan lingkaran terbuka di 5, menunjukkan x kurang dari 5."
+        }
       },
       {
         "id": "pk-009",
@@ -1625,9 +1938,18 @@ const SUBTESTS = [
         ],
         "answer": 1,
         "a": 0.9,
-        "b": -1.0,
+        "b": -1,
         "c": 0.2,
-        "explanation": "Menurut teorema Pythagoras, sisi miring = √(6² + 8²) = √100 = 10 cm."
+        "explanation": "Menurut teorema Pythagoras, sisi miring = √(6² + 8²) = √100 = 10 cm.",
+        "visual": {
+          "type": "shape",
+          "kind": "rightTriangle",
+          "title": "Segitiga siku-siku",
+          "base": "8 cm",
+          "height": "6 cm",
+          "hyp": "sisi miring = ?",
+          "alt": "Gambar segitiga siku-siku dengan sisi siku-siku 6 dan 8 sentimeter, sisi miring ditanyakan."
+        }
       },
       {
         "id": "pk-010",
@@ -1643,10 +1965,17 @@ const SUBTESTS = [
           "616 cm²"
         ],
         "answer": 2,
-        "a": 1.0,
+        "a": 1,
         "b": -0.6,
         "c": 0.2,
-        "explanation": "Luas = πr² = (22/7) × 7 × 7 = 154 cm²."
+        "explanation": "Luas = πr² = (22/7) × 7 × 7 = 154 cm².",
+        "visual": {
+          "type": "shape",
+          "kind": "circle",
+          "title": "Lingkaran",
+          "radius": "r = 7 cm",
+          "alt": "Gambar lingkaran dengan jari-jari 7 sentimeter."
+        }
       },
       {
         "id": "pk-011",
@@ -1665,7 +1994,16 @@ const SUBTESTS = [
         "a": 0.8,
         "b": -1.2,
         "c": 0.2,
-        "explanation": "Volume balok = p × l × t = 5 × 4 × 3 = 60 cm³."
+        "explanation": "Volume balok = p × l × t = 5 × 4 × 3 = 60 cm³.",
+        "visual": {
+          "type": "shape",
+          "kind": "cuboid",
+          "title": "Balok",
+          "p": "panjang 5 cm",
+          "l": "lebar 4 cm",
+          "t": "tinggi 3 cm",
+          "alt": "Gambar balok berukuran panjang 5, lebar 4, dan tinggi 3 sentimeter."
+        }
       },
       {
         "id": "pk-012",
@@ -1684,7 +2022,18 @@ const SUBTESTS = [
         "a": 0.8,
         "b": -1.1,
         "c": 0.2,
-        "explanation": "Jumlah sudut segitiga 180°, sehingga sudut ketiga = 180° − 50° − 60° = 70°."
+        "explanation": "Jumlah sudut segitiga 180°, sehingga sudut ketiga = 180° − 50° − 60° = 70°.",
+        "visual": {
+          "type": "shape",
+          "kind": "triangle",
+          "title": "Sudut-sudut segitiga",
+          "angles": [
+            "50°",
+            "60°",
+            "?"
+          ],
+          "alt": "Gambar segitiga dengan dua sudut 50 dan 60 derajat, sudut ketiga ditanyakan."
+        }
       },
       {
         "id": "pk-013",
@@ -1701,9 +2050,28 @@ const SUBTESTS = [
         ],
         "answer": 2,
         "a": 0.9,
-        "b": -1.0,
+        "b": -1,
         "c": 0.2,
-        "explanation": "Jumlah data = 40 dan banyak data 5, sehingga rata-rata = 40/5 = 8."
+        "explanation": "Jumlah data = 40 dan banyak data 5, sehingga rata-rata = 40/5 = 8.",
+        "visual": {
+          "type": "bar",
+          "title": "Data nilai",
+          "labels": [
+            "Data 1",
+            "Data 2",
+            "Data 3",
+            "Data 4",
+            "Data 5"
+          ],
+          "values": [
+            4,
+            6,
+            8,
+            10,
+            12
+          ],
+          "alt": "Diagram batang data 4, 6, 8, 10, dan 12."
+        }
       },
       {
         "id": "pk-014",
@@ -1722,7 +2090,28 @@ const SUBTESTS = [
         "a": 1.1,
         "b": -0.3,
         "c": 0.2,
-        "explanation": "Data sudah terurut dan banyaknya genap, sehingga median adalah rata-rata dua nilai tengah 7 dan 9, yaitu 8."
+        "explanation": "Data sudah terurut dan banyaknya genap, sehingga median adalah rata-rata dua nilai tengah 7 dan 9, yaitu 8.",
+        "visual": {
+          "type": "bar",
+          "title": "Data terurut",
+          "labels": [
+            "3",
+            "5",
+            "7",
+            "9",
+            "11",
+            "13"
+          ],
+          "values": [
+            3,
+            5,
+            7,
+            9,
+            11,
+            13
+          ],
+          "alt": "Diagram batang data terurut 3, 5, 7, 9, 11, dan 13."
+        }
       },
       {
         "id": "pk-015",
@@ -1741,7 +2130,19 @@ const SUBTESTS = [
         "a": 0.9,
         "b": -0.9,
         "c": 0.2,
-        "explanation": "Mata genap adalah 2, 4, 6 (3 dari 6 kemungkinan), sehingga peluangnya 3/6 = 1/2."
+        "explanation": "Mata genap adalah 2, 4, 6 (3 dari 6 kemungkinan), sehingga peluangnya 3/6 = 1/2.",
+        "visual": {
+          "type": "dice",
+          "mode": "faces",
+          "title": "Enam sisi dadu — mata genap ditandai hijau",
+          "highlight": [
+            2,
+            4,
+            6
+          ],
+          "note": "Mata dadu genap: 2, 4, 6",
+          "alt": "Gambar enam sisi dadu 1 sampai 6, sisi genap 2, 4, dan 6 ditandai hijau."
+        }
       },
       {
         "id": "pk-016",
@@ -1757,10 +2158,27 @@ const SUBTESTS = [
           "8/3"
         ],
         "answer": 2,
-        "a": 1.0,
+        "a": 1,
         "b": -0.5,
         "c": 0.2,
-        "explanation": "Ada 3 kelereng merah dari total 8 kelereng, sehingga peluangnya 3/8."
+        "explanation": "Ada 3 kelereng merah dari total 8 kelereng, sehingga peluangnya 3/8.",
+        "visual": {
+          "type": "marbles",
+          "title": "Isi kantong kelereng",
+          "groups": [
+            {
+              "label": "Merah",
+              "count": 3,
+              "color": "#C0392B"
+            },
+            {
+              "label": "Biru",
+              "count": 5,
+              "color": "#3E7CB1"
+            }
+          ],
+          "alt": "Gambar kantong berisi 3 kelereng merah dan 5 kelereng biru."
+        }
       },
       {
         "id": "pk-017",
@@ -1790,7 +2208,7 @@ const SUBTESTS = [
           "Benar",
           "Salah"
         ],
-        "a": 1.0,
+        "a": 1,
         "b": -0.4,
         "c": 0,
         "explanation": "2 prima dan 15 = 3 × 5 sehingga habis dibagi 3. Bilangan 9 = 3 × 3 bukan prima, dan 1 bukan bilangan prima menurut definisi."
@@ -1841,7 +2259,15 @@ const SUBTESTS = [
         "a": 0.8,
         "b": -1.3,
         "c": 0,
-        "explanation": "Luas persegi = sisi × sisi = 9 × 9 = 81 cm²."
+        "explanation": "Luas persegi = sisi × sisi = 9 × 9 = 81 cm².",
+        "visual": {
+          "type": "shape",
+          "kind": "square",
+          "title": "Persegi",
+          "side": "sisi 9 cm",
+          "inside": "Luas = ?",
+          "alt": "Gambar persegi dengan panjang sisi 9 sentimeter, luasnya ditanyakan."
+        }
       },
       {
         "id": "pk-020",
@@ -1856,7 +2282,27 @@ const SUBTESTS = [
         "a": 0.9,
         "b": -0.8,
         "c": 0,
-        "explanation": "Nilai 7 muncul tiga kali, paling sering dibanding nilai lain, sehingga modusnya 7."
+        "explanation": "Nilai 7 muncul tiga kali, paling sering dibanding nilai lain, sehingga modusnya 7.",
+        "visual": {
+          "type": "bar",
+          "title": "Frekuensi setiap nilai data",
+          "labels": [
+            "5",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "values": [
+            1,
+            3,
+            1,
+            1,
+            1
+          ],
+          "yLabel": "frekuensi",
+          "alt": "Diagram batang frekuensi data: nilai 5 muncul sekali, 7 muncul tiga kali, 8, 9, dan 10 masing-masing sekali."
+        }
       }
     ]
   },
@@ -1884,7 +2330,26 @@ const SUBTESTS = [
         "a": 1.1,
         "b": -0.6,
         "c": 0.2,
-        "explanation": "Teks menunjukkan konversi naik dari 54% menjadi 82% dengan zeolit abu sekam, tetapi juga menyebut pemanasan 550°C dan skala laboratorium sebagai keterbatasan; jadi gagasan utamanya adalah potensi sekaligus kendalanya."
+        "explanation": "Teks menunjukkan konversi naik dari 54% menjadi 82% dengan zeolit abu sekam, tetapi juga menyebut pemanasan 550°C dan skala laboratorium sebagai keterbatasan; jadi gagasan utamanya adalah potensi sekaligus kendalanya.",
+        "visual": {
+          "type": "bar",
+          "title": "Konversi minyak jelantah dalam uji laboratorium",
+          "labels": [
+            "Tanpa katalis",
+            "Zeolit abu sekam",
+            "Setelah 5 siklus",
+            "Setelah dicuci etanol"
+          ],
+          "values": [
+            54,
+            82,
+            76,
+            80
+          ],
+          "unit": "%",
+          "yLabel": "konversi (%)",
+          "alt": "Diagram batang konversi minyak jelantah: tanpa katalis 54 persen, dengan zeolit abu sekam 82 persen, setelah lima siklus 76 persen, setelah dicuci etanol kembali 80 persen."
+        }
       },
       {
         "id": "libindo-002",
@@ -1903,7 +2368,26 @@ const SUBTESTS = [
         "a": 1.3,
         "b": 0.4,
         "c": 0.2,
-        "explanation": "Konversi turun ke 76% lalu kembali ke 80% setelah dicuci etanol. Pemulihan oleh pencucian menunjukkan pori yang tertutup sisa reaksi, bukan katalis yang habis—teks juga menegaskan katalis tidak ikut habis bereaksi."
+        "explanation": "Konversi turun ke 76% lalu kembali ke 80% setelah dicuci etanol. Pemulihan oleh pencucian menunjukkan pori yang tertutup sisa reaksi, bukan katalis yang habis—teks juga menegaskan katalis tidak ikut habis bereaksi.",
+        "visual": {
+          "type": "bar",
+          "title": "Konversi minyak jelantah dalam uji laboratorium",
+          "labels": [
+            "Tanpa katalis",
+            "Zeolit abu sekam",
+            "Setelah 5 siklus",
+            "Setelah dicuci etanol"
+          ],
+          "values": [
+            54,
+            82,
+            76,
+            80
+          ],
+          "unit": "%",
+          "yLabel": "konversi (%)",
+          "alt": "Diagram batang konversi minyak jelantah: tanpa katalis 54 persen, dengan zeolit abu sekam 82 persen, setelah lima siklus 76 persen, setelah dicuci etanol kembali 80 persen."
+        }
       },
       {
         "id": "libindo-003",
@@ -1932,7 +2416,26 @@ const SUBTESTS = [
         "a": 1.2,
         "b": 0.1,
         "c": 0,
-        "explanation": "Bukti teks: konversi 82% berbanding 54% tanpa katalis dan katalis padat mudah dipisahkan sehingga limbah alkali berkurang. Sebaliknya, katalis didefinisikan tidak habis bereaksi, dan pemanasan 550°C serta skala laboratorium menunjukkan belum terbukti hemat energi industri."
+        "explanation": "Bukti teks: konversi 82% berbanding 54% tanpa katalis dan katalis padat mudah dipisahkan sehingga limbah alkali berkurang. Sebaliknya, katalis didefinisikan tidak habis bereaksi, dan pemanasan 550°C serta skala laboratorium menunjukkan belum terbukti hemat energi industri.",
+        "visual": {
+          "type": "bar",
+          "title": "Konversi minyak jelantah dalam uji laboratorium",
+          "labels": [
+            "Tanpa katalis",
+            "Zeolit abu sekam",
+            "Setelah 5 siklus",
+            "Setelah dicuci etanol"
+          ],
+          "values": [
+            54,
+            82,
+            76,
+            80
+          ],
+          "unit": "%",
+          "yLabel": "konversi (%)",
+          "alt": "Diagram batang konversi minyak jelantah: tanpa katalis 54 persen, dengan zeolit abu sekam 82 persen, setelah lima siklus 76 persen, setelah dicuci etanol kembali 80 persen."
+        }
       },
       {
         "id": "libindo-004",
@@ -1951,7 +2454,14 @@ const SUBTESTS = [
         "a": 0.9,
         "b": -0.9,
         "c": 0.2,
-        "explanation": "Teks secara eksplisit menyebut penurunan waktu dengung terutama pada 500–2.000 Hz, sedangkan bunyi di bawah 250 Hz hampir tidak berubah."
+        "explanation": "Teks secara eksplisit menyebut penurunan waktu dengung terutama pada 500–2.000 Hz, sedangkan bunyi di bawah 250 Hz hampir tidak berubah.",
+        "visual": {
+          "type": "scene",
+          "name": "panelAkustik",
+          "title": "Panel bambu berlubang dan rongga udara",
+          "caption": "Waktu dengung turun 1,8 → 0,9 detik, terutama pada 500–2.000 Hz.",
+          "alt": "Diagram penampang panel bambu berlubang dengan rongga udara di belakangnya sebelum dinding kelas; gelombang bunyi masuk dan energinya berubah menjadi panas."
+        }
       },
       {
         "id": "libindo-005",
@@ -1968,9 +2478,16 @@ const SUBTESTS = [
         ],
         "answer": 1,
         "a": 1.2,
-        "b": 0.0,
+        "b": 0,
         "c": 0.2,
-        "explanation": "Teks menjelaskan gelombang bunyi masuk dan bergetar di rongga, lalu sebagian energinya berubah menjadi panas; panel yang menempel rapat tanpa rongga justru kurang efektif."
+        "explanation": "Teks menjelaskan gelombang bunyi masuk dan bergetar di rongga, lalu sebagian energinya berubah menjadi panas; panel yang menempel rapat tanpa rongga justru kurang efektif.",
+        "visual": {
+          "type": "scene",
+          "name": "panelAkustik",
+          "title": "Panel bambu berlubang dan rongga udara",
+          "caption": "Waktu dengung turun 1,8 → 0,9 detik, terutama pada 500–2.000 Hz.",
+          "alt": "Diagram penampang panel bambu berlubang dengan rongga udara di belakangnya sebelum dinding kelas; gelombang bunyi masuk dan energinya berubah menjadi panas."
+        }
       },
       {
         "id": "libindo-006",
@@ -1989,7 +2506,14 @@ const SUBTESTS = [
         "a": 1.4,
         "b": 0.7,
         "c": 0.2,
-        "explanation": "Panel efektif pada 500–2.000 Hz untuk kejelasan ucapan, tetapi bunyi di bawah 250 Hz seperti dengung kipas hampir tidak berubah, sehingga masalah frekuensi rendah memerlukan solusi tambahan."
+        "explanation": "Panel efektif pada 500–2.000 Hz untuk kejelasan ucapan, tetapi bunyi di bawah 250 Hz seperti dengung kipas hampir tidak berubah, sehingga masalah frekuensi rendah memerlukan solusi tambahan.",
+        "visual": {
+          "type": "scene",
+          "name": "panelAkustik",
+          "title": "Panel bambu berlubang dan rongga udara",
+          "caption": "Waktu dengung turun 1,8 → 0,9 detik, terutama pada 500–2.000 Hz.",
+          "alt": "Diagram penampang panel bambu berlubang dengan rongga udara di belakangnya sebelum dinding kelas; gelombang bunyi masuk dan energinya berubah menjadi panas."
+        }
       },
       {
         "id": "libindo-007",
@@ -2008,7 +2532,13 @@ const SUBTESTS = [
         "a": 1.1,
         "b": -0.3,
         "c": 0.2,
-        "explanation": "Teks menyatakan daun dan ranting gugur menjadi makanan kepiting dan ikan muda, sehingga mangrove berfungsi sebagai tempat pembibitan biota laut."
+        "explanation": "Teks menyatakan daun dan ranting gugur menjadi makanan kepiting dan ikan muda, sehingga mangrove berfungsi sebagai tempat pembibitan biota laut.",
+        "visual": {
+          "type": "scene",
+          "name": "mangrove",
+          "title": "Ekosistem mangrove di pesisir berlumpur",
+          "alt": "Diagram hutan mangrove: akar napas mengambil udara, akar lain menahan sedimen, guguran daun menjadi makanan biota, karbon biru tersimpan di lumpur."
+        }
       },
       {
         "id": "libindo-008",
@@ -2027,7 +2557,22 @@ const SUBTESTS = [
         "a": 1.2,
         "b": 0.3,
         "c": 0.2,
-        "explanation": "Setelah tiga tahun tingkat hidup petak campuran 78% berbanding 51% pada petak satu jenis, dan jenis tunggal disebut lebih rentan terhadap hama serta perubahan salinitas."
+        "explanation": "Setelah tiga tahun tingkat hidup petak campuran 78% berbanding 51% pada petak satu jenis, dan jenis tunggal disebut lebih rentan terhadap hama serta perubahan salinitas.",
+        "visual": {
+          "type": "bar",
+          "title": "Tingkat hidup mangrove setelah tiga tahun",
+          "labels": [
+            "Campuran beberapa jenis",
+            "Satu jenis saja"
+          ],
+          "values": [
+            78,
+            51
+          ],
+          "unit": "%",
+          "yLabel": "tingkat hidup (%)",
+          "alt": "Diagram batang tingkat hidup mangrove setelah tiga tahun: petak campuran beberapa jenis 78 persen, petak satu jenis 51 persen."
+        }
       },
       {
         "id": "libindo-009",
@@ -2041,9 +2586,15 @@ const SUBTESTS = [
           "blue carbon"
         ],
         "a": 0.9,
-        "b": -1.0,
+        "b": -1,
         "c": 0,
-        "explanation": "Teks mendefinisikan secara langsung: karbon yang tersimpan di ekosistem pesisir seperti mangrove disebut karbon biru."
+        "explanation": "Teks mendefinisikan secara langsung: karbon yang tersimpan di ekosistem pesisir seperti mangrove disebut karbon biru.",
+        "visual": {
+          "type": "scene",
+          "name": "mangrove",
+          "title": "Ekosistem mangrove di pesisir berlumpur",
+          "alt": "Diagram hutan mangrove: akar napas mengambil udara, akar lain menahan sedimen, guguran daun menjadi makanan biota, karbon tersimpan di lumpur."
+        }
       },
       {
         "id": "libindo-010",
@@ -2059,10 +2610,15 @@ const SUBTESTS = [
           "Menggantikan pabrik sebagai pembeli susu"
         ],
         "answer": 1,
-        "a": 1.0,
+        "a": 1,
         "b": -0.7,
         "c": 0.2,
-        "explanation": "Teks menyebut tangki pendingin, mobil bersama, dan negosiasi langsung dengan pabrik menghasilkan harga lebih stabil dan rata-rata 12% lebih tinggi."
+        "explanation": "Teks menyebut tangki pendingin, mobil bersama, dan negosiasi langsung dengan pabrik menghasilkan harga lebih stabil dan rata-rata 12% lebih tinggi.",
+        "visual": {
+          "type": "scene",
+          "name": "koperasi",
+          "alt": "Diagram alur susu dari peternak ke koperasi bertangki pendingin, lalu angkutan bersama ke pabrik; harga rata-rata 12 persen lebih tinggi dan anggota menyetor sekurang-kurangnya 70 persen produksi."
+        }
       },
       {
         "id": "libindo-011",
@@ -2081,7 +2637,12 @@ const SUBTESTS = [
         "a": 1.3,
         "b": 0.5,
         "c": 0.2,
-        "explanation": "Pengurus dalam teks memperingatkan volume yang menyusut membuat biaya angkut per liter naik dan posisi tawar terhadap pabrik melemah bagi semua anggota."
+        "explanation": "Pengurus dalam teks memperingatkan volume yang menyusut membuat biaya angkut per liter naik dan posisi tawar terhadap pabrik melemah bagi semua anggota.",
+        "visual": {
+          "type": "scene",
+          "name": "koperasi",
+          "alt": "Diagram alur susu dari peternak ke koperasi bertangki pendingin, lalu angkutan bersama ke pabrik; harga rata-rata 12 persen lebih tinggi dan anggota menyetor sekurang-kurangnya 70 persen produksi."
+        }
       },
       {
         "id": "libindo-012",
@@ -2108,9 +2669,14 @@ const SUBTESTS = [
           }
         ],
         "a": 1.1,
-        "b": 0.0,
+        "b": 0,
         "c": 0,
-        "explanation": "Kewajiban setor hanya sekurang-kurangnya 70% dan ada iuran perawatan, sedangkan harga rata-rata 12% lebih tinggi; teks juga menunjukkan setoran yang turun menaikkan biaya angkut per liter bagi semua."
+        "explanation": "Kewajiban setor hanya sekurang-kurangnya 70% dan ada iuran perawatan, sedangkan harga rata-rata 12% lebih tinggi; teks juga menunjukkan setoran yang turun menaikkan biaya angkut per liter bagi semua.",
+        "visual": {
+          "type": "scene",
+          "name": "koperasi",
+          "alt": "Diagram alur susu dari peternak ke koperasi bertangki pendingin, lalu angkutan bersama ke pabrik; harga rata-rata 12 persen lebih tinggi dan anggota menyetor sekurang-kurangnya 70 persen produksi."
+        }
       },
       {
         "id": "libindo-013",
@@ -2129,7 +2695,13 @@ const SUBTESTS = [
         "a": 1.2,
         "b": -0.2,
         "c": 0.2,
-        "explanation": "Teks menekankan sejarawan tidak mengganti satu sumber dengan yang lain, melainkan mempertemukan arsip Eropa, naskah lokal, dan kisah lisan sambil menyadari bias masing-masing."
+        "explanation": "Teks menekankan sejarawan tidak mengganti satu sumber dengan yang lain, melainkan mempertemukan arsip Eropa, naskah lokal, dan kisah lisan sambil menyadari bias masing-masing.",
+        "visual": {
+          "type": "scene",
+          "name": "pelabuhan",
+          "title": "Dua sisi arsip perdagangan rempah",
+          "alt": "Diagram pelabuhan Nusantara: perahu pedagang lokal dengan cengkih dan pala serta naskah lokal dan kisah lisan, berhadapan dengan kapal perusahaan Eropa dan arsip jumlah angkutan."
+        }
       },
       {
         "id": "libindo-014",
@@ -2145,10 +2717,16 @@ const SUBTESTS = [
           "Temuan tentang jaringan pedagang perempuan pembiaya pelayaran dan aturan adat pembagian hasil"
         ],
         "answer": 4,
-        "a": 1.0,
+        "a": 1,
         "b": -0.5,
         "c": 0.2,
-        "explanation": "Naskah dan kisah lokal mengungkap pedagang perempuan yang membiayai pelayaran serta aturan adat pembagian hasil—hal yang tidak tampak dalam arsip Eropa yang hanya menyebut 'pemasok' tanpa nama."
+        "explanation": "Naskah dan kisah lokal mengungkap pedagang perempuan yang membiayai pelayaran serta aturan adat pembagian hasil—hal yang tidak tampak dalam arsip Eropa yang hanya menyebut 'pemasok' tanpa nama.",
+        "visual": {
+          "type": "scene",
+          "name": "pelabuhan",
+          "title": "Dua sisi arsip perdagangan rempah",
+          "alt": "Diagram pelabuhan Nusantara: perahu pedagang lokal dengan cengkih dan pala serta naskah lokal dan kisah lisan, berhadapan dengan kapal perusahaan Eropa dan arsip jumlah angkutan."
+        }
       },
       {
         "id": "libindo-015",
@@ -2167,7 +2745,13 @@ const SUBTESTS = [
         "a": 1.4,
         "b": 0.8,
         "c": 0.2,
-        "explanation": "Teks menutup dengan pernyataan bahwa perbedaan di antara sumber justru dijadikan petunjuk, dan angka arsip Eropa diuji dengan nama serta aturan dari sumber lokal."
+        "explanation": "Teks menutup dengan pernyataan bahwa perbedaan di antara sumber justru dijadikan petunjuk, dan angka arsip Eropa diuji dengan nama serta aturan dari sumber lokal.",
+        "visual": {
+          "type": "scene",
+          "name": "pelabuhan",
+          "title": "Dua sisi arsip perdagangan rempah",
+          "alt": "Diagram pelabuhan Nusantara: perahu pedagang lokal dengan cengkih dan pala serta naskah lokal dan kisah lisan, berhadapan dengan kapal perusahaan Eropa dan arsip jumlah angkutan."
+        }
       },
       {
         "id": "libindo-016",
@@ -2183,10 +2767,16 @@ const SUBTESTS = [
           "Perubahan jam melaut para nelayan"
         ],
         "answer": 0,
-        "a": 1.0,
+        "a": 1,
         "b": -0.8,
         "c": 0.2,
-        "explanation": "Teks menyebut tanah turun karena air tanah dipompa berlebihan, sementara permukaan laut naik; kedua proses itulah yang membuat rob kini hampir setiap bulan."
+        "explanation": "Teks menyebut tanah turun karena air tanah dipompa berlebihan, sementara permukaan laut naik; kedua proses itulah yang membuat rob kini hampir setiap bulan.",
+        "visual": {
+          "type": "scene",
+          "name": "rob",
+          "title": "Penampang kota pesisir yang dilanda banjir rob",
+          "alt": "Diagram penampang kota pesisir: laut pasang, tanggul, rumah ditinggikan, tanah turun karena air tanah dipompa berlebihan."
+        }
       },
       {
         "id": "libindo-017",
@@ -2215,7 +2805,13 @@ const SUBTESTS = [
         "a": 1.2,
         "b": 0.2,
         "c": 0,
-        "explanation": "Kawasan di balik tanggul tetap tergenang saat hujan bersamaan pasang, dan rob disebabkan penurunan tanah serta kenaikan laut. Sebaliknya, teks menegaskan relokasi ditolak karena jauh dari laut dan kerabat, dan adaptasi warga perlu didukung."
+        "explanation": "Kawasan di balik tanggul tetap tergenang saat hujan bersamaan pasang, dan rob disebabkan penurunan tanah serta kenaikan laut. Sebaliknya, teks menegaskan relokasi ditolak karena jauh dari laut dan kerabat, dan adaptasi warga perlu didukung.",
+        "visual": {
+          "type": "scene",
+          "name": "rob",
+          "title": "Penampang kota pesisir yang dilanda banjir rob",
+          "alt": "Diagram penampang kota pesisir: laut pasang, tanggul, rumah ditinggikan, tanah turun karena air tanah dipompa berlebihan."
+        }
       },
       {
         "id": "libindo-018",
@@ -2234,7 +2830,13 @@ const SUBTESTS = [
         "a": 1.3,
         "b": 0.4,
         "c": 0.2,
-        "explanation": "Kesimpulan peneliti persis menyebut pengendalian pemompaan air tanah, perbaikan drainase, dan dukungan terhadap adaptasi warga, karena tanggul saja tidak cukup."
+        "explanation": "Kesimpulan peneliti persis menyebut pengendalian pemompaan air tanah, perbaikan drainase, dan dukungan terhadap adaptasi warga, karena tanggul saja tidak cukup.",
+        "visual": {
+          "type": "scene",
+          "name": "rob",
+          "title": "Penampang kota pesisir yang dilanda banjir rob",
+          "alt": "Diagram penampang kota pesisir: laut pasang, tanggul, rumah ditinggikan, tanah turun karena air tanah dipompa berlebihan."
+        }
       },
       {
         "id": "libindo-019",
@@ -2288,7 +2890,7 @@ const SUBTESTS = [
           "Haru dan rindu yang tenang"
         ],
         "answer": 4,
-        "a": 1.0,
+        "a": 1,
         "b": -0.1,
         "c": 0.2,
         "explanation": "Pilihan citra senja yang hangat dan tangan ibu yang merapikan hal yang tak sempat dikatakan menghadirkan keharuan serta kerinduan yang tenang, bukan kemarahan atau kelucuan."
@@ -2310,7 +2912,13 @@ const SUBTESTS = [
         "a": 1.3,
         "b": 0.3,
         "c": 0.2,
-        "explanation": "Teks menjelaskan CO2 dilepaskan kembali dalam konsentrasi tinggi di sel seludang di sekitar enzim utama, sehingga kesalahan menangkap oksigen jarang terjadi."
+        "explanation": "Teks menjelaskan CO2 dilepaskan kembali dalam konsentrasi tinggi di sel seludang di sekitar enzim utama, sehingga kesalahan menangkap oksigen jarang terjadi.",
+        "visual": {
+          "type": "scene",
+          "name": "c4",
+          "title": "Pembagian kerja pada daun tumbuhan C4",
+          "alt": "Diagram daun tumbuhan C4: sel luar menangkap karbon dioksida menjadi senyawa berkarbon empat, lalu karbon dioksida pekat dilepaskan di sel seludang di sekitar enzim utama."
+        }
       },
       {
         "id": "libindo-023",
@@ -2329,7 +2937,13 @@ const SUBTESTS = [
         "a": 1.2,
         "b": 0.1,
         "c": 0.2,
-        "explanation": "Stomata C4 dapat membuka lebih singkat sehingga air hemat di cuaca panas-kering, tetapi biaya ATP tambahan membuat C3 lebih efisien di daerah sejuk dan basah; jadi keunggulan C4 bersifat situasional."
+        "explanation": "Stomata C4 dapat membuka lebih singkat sehingga air hemat di cuaca panas-kering, tetapi biaya ATP tambahan membuat C3 lebih efisien di daerah sejuk dan basah; jadi keunggulan C4 bersifat situasional.",
+        "visual": {
+          "type": "scene",
+          "name": "c4",
+          "title": "Pembagian kerja pada daun tumbuhan C4",
+          "alt": "Diagram daun tumbuhan C4: sel luar menangkap karbon dioksida menjadi senyawa berkarbon empat, lalu karbon dioksida pekat dilepaskan di sel seludang di sekitar enzim utama."
+        }
       },
       {
         "id": "libindo-024",
@@ -2358,7 +2972,13 @@ const SUBTESTS = [
         "a": 1.2,
         "b": 0.4,
         "c": 0,
-        "explanation": "Teks menegaskan kesalahan menangkap oksigen pada C3 saat panas-kering dan pembagian kerja sel luar–sel seludang pada C4. Namun, C4 memerlukan ATP tambahan dan C3 dapat lebih efisien di daerah sejuk-basah."
+        "explanation": "Teks menegaskan kesalahan menangkap oksigen pada C3 saat panas-kering dan pembagian kerja sel luar–sel seludang pada C4. Namun, C4 memerlukan ATP tambahan dan C3 dapat lebih efisien di daerah sejuk-basah.",
+        "visual": {
+          "type": "scene",
+          "name": "c4",
+          "title": "Pembagian kerja pada daun tumbuhan C4",
+          "alt": "Diagram daun tumbuhan C4: sel luar menangkap karbon dioksida menjadi senyawa berkarbon empat, lalu karbon dioksida pekat dilepaskan di sel seludang di sekitar enzim utama."
+        }
       },
       {
         "id": "libindo-025",
@@ -2375,9 +2995,14 @@ const SUBTESTS = [
         ],
         "answer": 1,
         "a": 1.2,
-        "b": 0.0,
+        "b": 0,
         "c": 0.2,
-        "explanation": "Rekaman menunjukkan remaja mampu beralih ke bahasa formal saat presentasi, dan kata daerah berfungsi menandai kedekatan serta identitas, bukan ketidakmampuan."
+        "explanation": "Rekaman menunjukkan remaja mampu beralih ke bahasa formal saat presentasi, dan kata daerah berfungsi menandai kedekatan serta identitas, bukan ketidakmampuan.",
+        "visual": {
+          "type": "scene",
+          "name": "campurKode",
+          "alt": "Diagram dua gelembung percakapan remaja yang sama: sapaan akrab bahasa daerah dengan teman dan bahasa Indonesia formal saat presentasi kelas."
+        }
       },
       {
         "id": "libindo-026",
@@ -2396,7 +3021,12 @@ const SUBTESTS = [
         "a": 1.3,
         "b": 0.5,
         "c": 0.2,
-        "explanation": "Kesimpulan peneliti: bahasa bertahan bila dipakai dalam percakapan sehari-hari termasuk ruang digital, sambil tetap melatih ragam formal—bukan sekadar menyusun kamus."
+        "explanation": "Kesimpulan peneliti: bahasa bertahan bila dipakai dalam percakapan sehari-hari termasuk ruang digital, sambil tetap melatih ragam formal—bukan sekadar menyusun kamus.",
+        "visual": {
+          "type": "scene",
+          "name": "campurKode",
+          "alt": "Diagram dua gelembung percakapan remaja yang sama: sapaan akrab bahasa daerah dengan teman dan bahasa Indonesia formal saat presentasi kelas."
+        }
       },
       {
         "id": "libindo-027",
@@ -2413,7 +3043,12 @@ const SUBTESTS = [
         "a": 0.9,
         "b": -0.8,
         "c": 0,
-        "explanation": "Teks mendefinisikan pencampuran unsur dua bahasa dalam satu tuturan sebagai campur kode."
+        "explanation": "Teks mendefinisikan pencampuran unsur dua bahasa dalam satu tuturan sebagai campur kode.",
+        "visual": {
+          "type": "scene",
+          "name": "campurKode",
+          "alt": "Diagram dua gelembung percakapan remaja yang sama: sapaan akrab bahasa daerah dengan teman dan bahasa Indonesia formal saat presentasi kelas."
+        }
       },
       {
         "id": "libindo-028",
@@ -2506,10 +3141,16 @@ const SUBTESTS = [
           "Researchers stopped monitoring those plots."
         ],
         "answer": 1,
-        "a": 1.0,
+        "a": 1,
         "b": -0.8,
         "c": 0.2,
-        "explanation": "Teks menyatakan limpasan kaya nutrien memicu alga menutupi daun muda di dekat muara, sehingga pemulihan lebih lambat."
+        "explanation": "Teks menyatakan limpasan kaya nutrien memicu alga menutupi daun muda di dekat muara, sehingga pemulihan lebih lambat.",
+        "visual": {
+          "type": "scene",
+          "name": "seagrass",
+          "title": "Seagrass meadow in shallow coastal water",
+          "alt": "Diagram of a seagrass meadow: leaves slow waves, roots trap sediment, young fish shelter among the blades, carbon is stored in the mud."
+        }
       },
       {
         "id": "libinggris-002",
@@ -2529,7 +3170,13 @@ const SUBTESTS = [
         "a": 1.2,
         "b": -0.2,
         "c": 0.2,
-        "explanation": "Kesimpulan tim peneliti adalah penanaman saja tidak cukup; perlindungan plot dan pengurangan polusi darat sama-sama diperlukan."
+        "explanation": "Kesimpulan tim peneliti adalah penanaman saja tidak cukup; perlindungan plot dan pengurangan polusi darat sama-sama diperlukan.",
+        "visual": {
+          "type": "scene",
+          "name": "seagrass",
+          "title": "Seagrass meadow in shallow coastal water",
+          "alt": "Diagram of a seagrass meadow: leaves slow waves, roots trap sediment, young fish shelter among the blades, carbon is stored in the mud."
+        }
       },
       {
         "id": "libinggris-003",
@@ -2559,7 +3206,13 @@ const SUBTESTS = [
         "a": 1.1,
         "b": 0.1,
         "c": 0,
-        "explanation": "Pernyataan pertama sesuai teks. Karbon disimpan di lumpur di bawah tanaman, bukan hanya daun; peneliti justru menyimpulkan penanaman saja tidak cukup."
+        "explanation": "Pernyataan pertama sesuai teks. Karbon disimpan di lumpur di bawah tanaman, bukan hanya daun; peneliti justru menyimpulkan penanaman saja tidak cukup.",
+        "visual": {
+          "type": "scene",
+          "name": "seagrass",
+          "title": "Seagrass meadow in shallow coastal water",
+          "alt": "Diagram of a seagrass meadow: leaves slow waves, roots trap sediment, young fish shelter among the blades, carbon is stored in the mud."
+        }
       },
       {
         "id": "libinggris-004",
@@ -2577,9 +3230,14 @@ const SUBTESTS = [
         ],
         "answer": 1,
         "a": 0.9,
-        "b": -1.0,
+        "b": -1,
         "c": 0.2,
-        "explanation": "Catatan digital memudahkan pedagang melacak penjualan harian dan mengajukan pinjaman kecil; teks tidak menyebut jaminan persetujuan pinjaman."
+        "explanation": "Catatan digital memudahkan pedagang melacak penjualan harian dan mengajukan pinjaman kecil; teks tidak menyebut jaminan persetujuan pinjaman.",
+        "visual": {
+          "type": "scene",
+          "name": "qrMarket",
+          "alt": "Illustration of a traditional market stall offering two ways to pay: cash and QR-code payment on a phone."
+        }
       },
       {
         "id": "libinggris-005",
@@ -2599,7 +3257,12 @@ const SUBTESTS = [
         "a": 1.1,
         "b": -0.3,
         "c": 0.2,
-        "explanation": "Koordinator berpendapat teknologi harus memperluas pilihan pedagang, bukan memaksa mereka meninggalkan uang tunai."
+        "explanation": "Koordinator berpendapat teknologi harus memperluas pilihan pedagang, bukan memaksa mereka meninggalkan uang tunai.",
+        "visual": {
+          "type": "scene",
+          "name": "qrMarket",
+          "alt": "Illustration of a traditional market stall offering two ways to pay: cash and QR-code payment on a phone."
+        }
       },
       {
         "id": "libinggris-006",
@@ -2619,7 +3282,12 @@ const SUBTESTS = [
         "a": 1.2,
         "b": 0.3,
         "c": 0.2,
-        "explanation": "Koperasi melatih pedagang dan mengizinkan kedua metode pembayaran, jadi kebijakan yang sejalan adalah mendukung kombinasi tunai dan digital."
+        "explanation": "Koperasi melatih pedagang dan mengizinkan kedua metode pembayaran, jadi kebijakan yang sejalan adalah mendukung kombinasi tunai dan digital.",
+        "visual": {
+          "type": "scene",
+          "name": "qrMarket",
+          "alt": "Illustration of a traditional market stall offering two ways to pay: cash and QR-code payment on a phone."
+        }
       },
       {
         "id": "libinggris-007",
@@ -2639,7 +3307,12 @@ const SUBTESTS = [
         "a": 1.1,
         "b": -0.4,
         "c": 0.2,
-        "explanation": "Catatan terasa familier, tetapi soal latihan menunjukkan banyak celah; Sinta belajar bahwa rasa familier bukan bukti penguasaan."
+        "explanation": "Catatan terasa familier, tetapi soal latihan menunjukkan banyak celah; Sinta belajar bahwa rasa familier bukan bukti penguasaan.",
+        "visual": {
+          "type": "scene",
+          "name": "study",
+          "alt": "Diagram comparing rereading notes, which feels familiar, with recalling from memory, which makes gaps visible."
+        }
       },
       {
         "id": "libinggris-008",
@@ -2659,7 +3332,12 @@ const SUBTESTS = [
         "a": 0.8,
         "b": -0.9,
         "c": 0.2,
-        "explanation": "Dalam konteks ini, soal latihan mengungkap (revealed) celah pemahaman yang sebelumnya tidak disadari Sinta."
+        "explanation": "Dalam konteks ini, soal latihan mengungkap (revealed) celah pemahaman yang sebelumnya tidak disadari Sinta.",
+        "visual": {
+          "type": "scene",
+          "name": "study",
+          "alt": "Diagram comparing rereading notes, which feels familiar, with recalling from memory, which makes gaps visible."
+        }
       },
       {
         "id": "libinggris-009",
@@ -2676,10 +3354,15 @@ const SUBTESTS = [
           "They replaced the need to explain reactions."
         ],
         "answer": 0,
-        "a": 1.0,
+        "a": 1,
         "b": -0.5,
         "c": 0.2,
-        "explanation": "Kesalahan menunjukkan bagian yang belum dikuasai sehingga menjadi panduan untuk sesi belajar berikutnya."
+        "explanation": "Kesalahan menunjukkan bagian yang belum dikuasai sehingga menjadi panduan untuk sesi belajar berikutnya.",
+        "visual": {
+          "type": "scene",
+          "name": "study",
+          "alt": "Diagram comparing rereading notes, which feels familiar, with recalling from memory, which makes gaps visible."
+        }
       },
       {
         "id": "libinggris-010",
@@ -2696,10 +3379,16 @@ const SUBTESTS = [
           "They needed no watering once trees were planted."
         ],
         "answer": 2,
-        "a": 1.0,
+        "a": 1,
         "b": -0.6,
         "c": 0.2,
-        "explanation": "Angka 2,8°C adalah rata-rata selisih suhu sore hari dibanding halte tanpa naungan di jalan serupa, bukan selisih tetap setiap saat."
+        "explanation": "Angka 2,8°C adalah rata-rata selisih suhu sore hari dibanding halte tanpa naungan di jalan serupa, bukan selisih tetap setiap saat.",
+        "visual": {
+          "type": "scene",
+          "name": "busStop",
+          "title": "Temperature sensors at 40 bus stops",
+          "alt": "Diagram of a shaded bus stop under a large tree and an unshaded stop in the sun; shaded stops were on average 2.8 degrees Celsius cooler in the afternoon."
+        }
       },
       {
         "id": "libinggris-011",
@@ -2716,10 +3405,16 @@ const SUBTESTS = [
           "They are the easiest stops to water every day."
         ],
         "answer": 3,
-        "a": 1.0,
+        "a": 1,
         "b": -0.2,
         "c": 0.2,
-        "explanation": "Prioritas diberikan pada halte yang banyak digunakan lansia dan anak sekolah, kelompok yang lebih rentan terhadap panas."
+        "explanation": "Prioritas diberikan pada halte yang banyak digunakan lansia dan anak sekolah, kelompok yang lebih rentan terhadap panas.",
+        "visual": {
+          "type": "scene",
+          "name": "busStop",
+          "title": "Temperature sensors at 40 bus stops",
+          "alt": "Diagram of a shaded bus stop under a large tree and an unshaded stop in the sun; shaded stops were on average 2.8 degrees Celsius cooler in the afternoon."
+        }
       },
       {
         "id": "libinggris-012",
@@ -2749,7 +3444,13 @@ const SUBTESTS = [
         "a": 1.1,
         "b": 0.2,
         "c": 0,
-        "explanation": "Dua pernyataan pertama dinyatakan langsung dalam teks. Peneliti justru menolak pembagian pohon yang sama rata dan menyarankan prioritas halte tertentu."
+        "explanation": "Dua pernyataan pertama dinyatakan langsung dalam teks. Peneliti justru menolak pembagian pohon yang sama rata dan menyarankan prioritas halte tertentu.",
+        "visual": {
+          "type": "scene",
+          "name": "busStop",
+          "title": "Temperature sensors at 40 bus stops",
+          "alt": "Diagram of a shaded bus stop under a large tree and an unshaded stop in the sun; shaded stops were on average 2.8 degrees Celsius cooler in the afternoon."
+        }
       },
       {
         "id": "libinggris-013",
@@ -2766,10 +3467,15 @@ const SUBTESTS = [
           "To record interviews without involving the narrators"
         ],
         "answer": 2,
-        "a": 1.0,
+        "a": 1,
         "b": -0.7,
         "c": 0.2,
-        "explanation": "Tujuan proyek dinyatakan di akhir teks: melestarikan pengetahuan praktis dan kisah keluarga bagi generasi muda."
+        "explanation": "Tujuan proyek dinyatakan di akhir teks: melestarikan pengetahuan praktis dan kisah keluarga bagi generasi muda.",
+        "visual": {
+          "type": "scene",
+          "name": "archive",
+          "alt": "Diagram of recording fishermen's oral histories in the local dialect and storing them in a digital archive with original terms kept and short explanations added."
+        }
       },
       {
         "id": "libinggris-014",
@@ -2789,7 +3495,12 @@ const SUBTESTS = [
         "a": 1.1,
         "b": -0.1,
         "c": 0.2,
-        "explanation": "Istilah angin dan arus dalam dialek setempat tidak memiliki padanan dalam bahasa Indonesia baku, sehingga kata asli dipertahankan dan diberi penjelasan."
+        "explanation": "Istilah angin dan arus dalam dialek setempat tidak memiliki padanan dalam bahasa Indonesia baku, sehingga kata asli dipertahankan dan diberi penjelasan.",
+        "visual": {
+          "type": "scene",
+          "name": "archive",
+          "alt": "Diagram of recording fishermen's oral histories in the local dialect and storing them in a digital archive with original terms kept and short explanations added."
+        }
       },
       {
         "id": "libinggris-015",
@@ -2809,7 +3520,12 @@ const SUBTESTS = [
         "a": 1.3,
         "b": 0.4,
         "c": 0.2,
-        "explanation": "Proyek meminta izin narator sebelum mengunggah dan mempertahankan istilah lokal beserta penjelasannya; kedua hal itu mencerminkan etika dan tujuan arsip."
+        "explanation": "Proyek meminta izin narator sebelum mengunggah dan mempertahankan istilah lokal beserta penjelasannya; kedua hal itu mencerminkan etika dan tujuan arsip.",
+        "visual": {
+          "type": "scene",
+          "name": "archive",
+          "alt": "Diagram of recording fishermen's oral histories in the local dialect and storing them in a digital archive with original terms kept and short explanations added."
+        }
       },
       {
         "id": "libinggris-016",
@@ -2829,7 +3545,13 @@ const SUBTESTS = [
         "a": 0.9,
         "b": -0.8,
         "c": 0.2,
-        "explanation": "Teks menyebut dua alarm palsu terjadi karena sensor belum dikalibrasi setelah dipindahkan."
+        "explanation": "Teks menyebut dua alarm palsu terjadi karena sensor belum dikalibrasi setelah dipindahkan.",
+        "visual": {
+          "type": "scene",
+          "name": "sensor",
+          "title": "Early-warning sensors above the school",
+          "alt": "Diagram of a hillside with rain gauges and soil-moisture sensors above a school, sending a warning when heavy rain falls on saturated soil."
+        }
       },
       {
         "id": "libinggris-017",
@@ -2846,10 +3568,16 @@ const SUBTESTS = [
           "Whenever local residents disagreed with the data"
         ],
         "answer": 1,
-        "a": 1.0,
+        "a": 1,
         "b": -0.4,
         "c": 0.2,
-        "explanation": "Peringatan dikirim ketika hujan lebat turun di atas tanah yang sudah jenuh air."
+        "explanation": "Peringatan dikirim ketika hujan lebat turun di atas tanah yang sudah jenuh air.",
+        "visual": {
+          "type": "scene",
+          "name": "sensor",
+          "title": "Early-warning sensors above the school",
+          "alt": "Diagram of a hillside with rain gauges and soil-moisture sensors above a school, sending a warning when heavy rain falls on saturated soil."
+        }
       },
       {
         "id": "libinggris-018",
@@ -2879,7 +3607,13 @@ const SUBTESTS = [
         "a": 1.2,
         "b": 0.3,
         "c": 0,
-        "explanation": "Siswa menegaskan sensor tidak memprediksi longsor sendiri; datanya harus digabung dengan pengamatan lokal, dan mereka membuat daftar periksa mingguan."
+        "explanation": "Siswa menegaskan sensor tidak memprediksi longsor sendiri; datanya harus digabung dengan pengamatan lokal, dan mereka membuat daftar periksa mingguan.",
+        "visual": {
+          "type": "scene",
+          "name": "sensor",
+          "title": "Early-warning sensors above the school",
+          "alt": "Diagram of a hillside with rain gauges and soil-moisture sensors above a school, sending a warning when heavy rain falls on saturated soil."
+        }
       },
       {
         "id": "libinggris-019",
@@ -2899,7 +3633,12 @@ const SUBTESTS = [
         "a": 1.1,
         "b": -0.2,
         "c": 0.2,
-        "explanation": "Raka kini mempelajari sejarah dengan menanyakan fungsi benda dan kisah di baliknya, bukan sekadar menghafal tanggal yang terpisah."
+        "explanation": "Raka kini mempelajari sejarah dengan menanyakan fungsi benda dan kisah di baliknya, bukan sekadar menghafal tanggal yang terpisah.",
+        "visual": {
+          "type": "scene",
+          "name": "museum",
+          "alt": "Illustration of a museum guide asking visitors how an object was used, with visitors discussing the object."
+        }
       },
       {
         "id": "libinggris-020",
@@ -2919,7 +3658,12 @@ const SUBTESTS = [
         "a": 0.9,
         "b": -0.6,
         "c": 0.2,
-        "explanation": "Pengunjung kehilangan minat karena Raka menyampaikan fakta hafalan tanpa jeda; pendekatan barunya memberi ruang pengamatan dan diskusi."
+        "explanation": "Pengunjung kehilangan minat karena Raka menyampaikan fakta hafalan tanpa jeda; pendekatan barunya memberi ruang pengamatan dan diskusi.",
+        "visual": {
+          "type": "scene",
+          "name": "museum",
+          "alt": "Illustration of a museum guide asking visitors how an object was used, with visitors discussing the object."
+        }
       }
     ]
   },
@@ -2948,7 +3692,19 @@ const SUBTESTS = [
         "a": 1.1,
         "b": -0.4,
         "c": 0.2,
-        "explanation": "Harga setelah diskon 25% adalah 480.000 × 0,75 = Rp360.000. Voucher 10% membuat harga menjadi 360.000 × 0,90 = Rp324.000, lalu ditambah ongkir Rp20.000 menjadi Rp344.000."
+        "explanation": "Harga setelah diskon 25% adalah 480.000 × 0,75 = Rp360.000. Voucher 10% membuat harga menjadi 360.000 × 0,90 = Rp324.000, lalu ditambah ongkir Rp20.000 menjadi Rp344.000.",
+        "visual": {
+          "type": "flow",
+          "title": "Alur harga tas",
+          "steps": [
+            "Rp480.000",
+            "Diskon 25%",
+            "Voucher 10%",
+            "Ongkir Rp20.000",
+            "Total = ?"
+          ],
+          "alt": "Alur harga tas 480 ribu rupiah mendapat diskon 25 persen, voucher potongan 10 persen, lalu ditambah ongkos kirim 20 ribu rupiah."
+        }
       },
       {
         "id": "pm-002",
@@ -2968,7 +3724,38 @@ const SUBTESTS = [
         "a": 1.3,
         "b": 0.2,
         "c": 0.2,
-        "explanation": "Misalkan tiket dewasa D dan anak A. Dari 3D+2A=170.000 dan 2D+3A=155.000 diperoleh D=Rp40.000 dan A=Rp25.000. Jadi 4D+A=160.000+25.000=Rp185.000."
+        "explanation": "Misalkan tiket dewasa D dan anak A. Dari 3D+2A=170.000 dan 2D+3A=155.000 diperoleh D=Rp40.000 dan A=Rp25.000. Jadi 4D+A=160.000+25.000=Rp185.000.",
+        "visual": {
+          "type": "table",
+          "title": "Harga tiket pertunjukan",
+          "head": [
+            "Pembelian",
+            "Tiket dewasa",
+            "Tiket anak",
+            "Total bayar"
+          ],
+          "rows": [
+            [
+              "Paket A",
+              "3",
+              "2",
+              "Rp170.000"
+            ],
+            [
+              "Paket B",
+              "2",
+              "3",
+              "Rp155.000"
+            ],
+            [
+              "Ditanyakan",
+              "4",
+              "1",
+              "?"
+            ]
+          ],
+          "alt": "Tabel harga tiket: 3 dewasa dan 2 anak seharga 170 ribu, 2 dewasa dan 3 anak seharga 155 ribu, ditanyakan harga 4 dewasa dan 1 anak."
+        }
       },
       {
         "id": "pm-003",
@@ -2995,10 +3782,30 @@ const SUBTESTS = [
             "correct": false
           }
         ],
-        "a": 1.0,
+        "a": 1,
         "b": -0.5,
         "c": 0,
-        "explanation": "Total penjualan 12+15+15+18+20=80 porsi, sehingga rata-ratanya 80/5=16 dan pernyataan total 82 salah. Nilai tengah data terurut adalah 15."
+        "explanation": "Total penjualan 12+15+15+18+20=80 porsi, sehingga rata-ratanya 80/5=16 dan pernyataan total 82 salah. Nilai tengah data terurut adalah 15.",
+        "visual": {
+          "type": "bar",
+          "title": "Penjualan kedai Senin–Jumat",
+          "labels": [
+            "Senin",
+            "Selasa",
+            "Rabu",
+            "Kamis",
+            "Jumat"
+          ],
+          "values": [
+            12,
+            15,
+            15,
+            18,
+            20
+          ],
+          "yLabel": "porsi terjual",
+          "alt": "Diagram batang penjualan kedai: Senin 12, Selasa 15, Rabu 15, Kamis 18, Jumat 20 porsi."
+        }
       },
       {
         "id": "pm-004",
@@ -3018,7 +3825,16 @@ const SUBTESTS = [
         "a": 1.1,
         "b": -0.1,
         "c": 0.2,
-        "explanation": "Luas taman 18×12=216 m². Luas kolam 3,14×3²=28,26 m². Luas di luar kolam adalah 216−28,26=187,74 m²."
+        "explanation": "Luas taman 18×12=216 m². Luas kolam 3,14×3²=28,26 m². Luas di luar kolam adalah 216−28,26=187,74 m².",
+        "visual": {
+          "type": "shape",
+          "kind": "garden",
+          "title": "Taman dengan kolam lingkaran di tengah",
+          "bottom": "18 m",
+          "side": "12 m",
+          "radius": "r = 3 m",
+          "alt": "Denah taman persegi panjang 18 kali 12 meter dengan kolam lingkaran berjari-jari 3 meter di tengahnya."
+        }
       },
       {
         "id": "pm-005",
@@ -3038,7 +3854,29 @@ const SUBTESTS = [
         "a": 1.3,
         "b": 0.5,
         "c": 0.2,
-        "explanation": "Peluang kelereng pertama biru 5/12 dan kedua biru 4/11. Hasil kalinya 20/132=5/33."
+        "explanation": "Peluang kelereng pertama biru 5/12 dan kedua biru 4/11. Hasil kalinya 20/132=5/33.",
+        "visual": {
+          "type": "marbles",
+          "title": "Isi kantong — diambil dua kelereng tanpa pengembalian",
+          "groups": [
+            {
+              "label": "Merah",
+              "count": 4,
+              "color": "#C0392B"
+            },
+            {
+              "label": "Biru",
+              "count": 5,
+              "color": "#3E7CB1"
+            },
+            {
+              "label": "Kuning",
+              "count": 3,
+              "color": "#D4A017"
+            }
+          ],
+          "alt": "Gambar kantong berisi 4 kelereng merah, 5 biru, dan 3 kuning."
+        }
       },
       {
         "id": "pm-006",
@@ -3052,10 +3890,33 @@ const SUBTESTS = [
           "15",
           "15 km"
         ],
-        "a": 1.0,
+        "a": 1,
         "b": -0.3,
         "c": 0,
-        "explanation": "Biaya untuk x km adalah 8.000+4.000x. Dari 8.000+4.000x=68.000 diperoleh 4.000x=60.000, sehingga x=15 km."
+        "explanation": "Biaya untuk x km adalah 8.000+4.000x. Dari 8.000+4.000x=68.000 diperoleh 4.000x=60.000, sehingga x=15 km.",
+        "visual": {
+          "type": "line",
+          "title": "Tarif layanan antar menurut jarak",
+          "labels": [
+            "0 km",
+            "5 km",
+            "10 km",
+            "15 km"
+          ],
+          "series": [
+            {
+              "name": "tarif (ribu Rp)",
+              "values": [
+                8,
+                28,
+                48,
+                68
+              ]
+            }
+          ],
+          "showValues": true,
+          "alt": "Grafik garis tarif layanan antar: biaya awal 8 ribu rupiah, naik 4 ribu per kilometer, mencapai 68 ribu pada 15 kilometer."
+        }
       },
       {
         "id": "pm-007",
@@ -3072,10 +3933,28 @@ const SUBTESTS = [
           "840 ml"
         ],
         "answer": 3,
-        "a": 1.0,
+        "a": 1,
         "b": -0.6,
         "c": 0.2,
-        "explanation": "Sirup adalah 2 dari 7 bagian total. Volumenya 2/7 × 2,1 liter = 0,6 liter = 600 ml."
+        "explanation": "Sirup adalah 2 dari 7 bagian total. Volumenya 2/7 × 2,1 liter = 0,6 liter = 600 ml.",
+        "visual": {
+          "type": "ratio",
+          "title": "Perbandingan sirup dan air",
+          "totalLabel": "total minuman 2,1 liter",
+          "parts": [
+            {
+              "label": "Sirup",
+              "value": 2,
+              "color": "#C0392B"
+            },
+            {
+              "label": "Air",
+              "value": 5,
+              "color": "#3E7CB1"
+            }
+          ],
+          "alt": "Batang perbandingan sirup berbanding air sama dengan 2 berbanding 5, total minuman 2,1 liter."
+        }
       },
       {
         "id": "pm-008",
@@ -3095,7 +3974,16 @@ const SUBTESTS = [
         "a": 1.2,
         "b": 0.1,
         "c": 0.2,
-        "explanation": "Volume silinder πr²h = 22/7 × 0,7² × 1,2 = 1,848 m³. Karena 1 m³ = 1.000 liter, volumenya 1.848 liter."
+        "explanation": "Volume silinder πr²h = 22/7 × 0,7² × 1,2 = 1,848 m³. Karena 1 m³ = 1.000 liter, volumenya 1.848 liter.",
+        "visual": {
+          "type": "shape",
+          "kind": "cylinder",
+          "title": "Tandon air berbentuk silinder",
+          "radius": "r = 0,7 m",
+          "height": "t = 1,2 m",
+          "note": "Tandon terisi penuh.",
+          "alt": "Gambar tandon air silinder berjari-jari 0,7 meter dan tinggi 1,2 meter."
+        }
       },
       {
         "id": "pm-009",
@@ -3115,7 +4003,21 @@ const SUBTESTS = [
         "a": 0.9,
         "b": -0.7,
         "c": 0.2,
-        "explanation": "Jumlah nilai awal 5×72=360. Setelah ditambah 90, jumlahnya 450, sehingga rata-rata 6 siswa adalah 450/6=75."
+        "explanation": "Jumlah nilai awal 5×72=360. Setelah ditambah 90, jumlahnya 450, sehingga rata-rata 6 siswa adalah 450/6=75.",
+        "visual": {
+          "type": "bar",
+          "title": "Nilai siswa sebelum dan sesudah bergabung",
+          "labels": [
+            "Rata-rata 5 siswa",
+            "Siswa baru"
+          ],
+          "values": [
+            72,
+            90
+          ],
+          "yLabel": "nilai",
+          "alt": "Diagram batang rata-rata nilai lima siswa 72 dan nilai siswa baru yang bergabung 90."
+        }
       },
       {
         "id": "pm-010",
@@ -3143,9 +4045,30 @@ const SUBTESTS = [
           }
         ],
         "a": 1.1,
-        "b": 0.0,
+        "b": 0,
         "c": 0,
-        "explanation": "C(10)=15.000+25.000=Rp40.000 dan tiap eksemplar tambahan berharga Rp2.500 sehingga 4 eksemplar menambah Rp10.000. Dari 15.000+2.500x=65.000 diperoleh x=20, bukan 24."
+        "explanation": "C(10)=15.000+25.000=Rp40.000 dan tiap eksemplar tambahan berharga Rp2.500 sehingga 4 eksemplar menambah Rp10.000. Dari 15.000+2.500x=65.000 diperoleh x=20, bukan 24.",
+        "visual": {
+          "type": "line",
+          "title": "Biaya mencetak buklet C(x) = 15.000 + 2.500x",
+          "labels": [
+            "0",
+            "10",
+            "20"
+          ],
+          "series": [
+            {
+              "name": "biaya (ribu Rp)",
+              "values": [
+                15,
+                40,
+                65
+              ]
+            }
+          ],
+          "showValues": true,
+          "alt": "Grafik garis biaya mencetak buklet: 15 ribu rupiah untuk nol eksemplar, 40 ribu untuk 10, dan 65 ribu untuk 20 eksemplar."
+        }
       },
       {
         "id": "pm-011",
@@ -3163,9 +4086,18 @@ const SUBTESTS = [
         ],
         "answer": 0,
         "a": 0.8,
-        "b": -1.0,
+        "b": -1,
         "c": 0.2,
-        "explanation": "Panjang tangga adalah sisi miring segitiga siku-siku: √(9²+12²)=√225=15 m."
+        "explanation": "Panjang tangga adalah sisi miring segitiga siku-siku: √(9²+12²)=√225=15 m.",
+        "visual": {
+          "type": "shape",
+          "kind": "ladder",
+          "title": "Tangga disandarkan pada dinding",
+          "height": "12 m",
+          "distance": "jarak kaki tangga ke dinding 9 m",
+          "hyp": "panjang tangga = ?",
+          "alt": "Diagram tangga disandarkan pada dinding vertikal, kaki tangga 9 meter dari dinding dan ujung atas mencapai ketinggian 12 meter."
+        }
       },
       {
         "id": "pm-012",
@@ -3185,7 +4117,25 @@ const SUBTESTS = [
         "a": 1.1,
         "b": -0.2,
         "c": 0.2,
-        "explanation": "Dalam 12 jam terjadi 12/3=4 kali pelipatan. Jumlah akhir 200×2⁴=200×16=3.200 sel."
+        "explanation": "Dalam 12 jam terjadi 12/3=4 kali pelipatan. Jumlah akhir 200×2⁴=200×16=3.200 sel.",
+        "visual": {
+          "type": "bar",
+          "title": "Pertumbuhan kultur bakteri (berlipat dua tiap 3 jam)",
+          "labels": [
+            "0 jam",
+            "3 jam",
+            "6 jam",
+            "9 jam"
+          ],
+          "values": [
+            200,
+            400,
+            800,
+            1600
+          ],
+          "yLabel": "jumlah sel",
+          "alt": "Diagram batang jumlah bakteri: 200 sel pada awal, 400 setelah 3 jam, 800 setelah 6 jam, 1600 setelah 9 jam."
+        }
       },
       {
         "id": "pm-013",
@@ -3203,7 +4153,15 @@ const SUBTESTS = [
         "a": 0.8,
         "b": -1.1,
         "c": 0,
-        "explanation": "Luas segitiga = ½ × alas × tinggi = ½ × 14 × 9 = 63 cm²."
+        "explanation": "Luas segitiga = ½ × alas × tinggi = ½ × 14 × 9 = 63 cm².",
+        "visual": {
+          "type": "shape",
+          "kind": "triangle",
+          "title": "Papan berbentuk segitiga",
+          "base": "alas 14 cm",
+          "altitude": "tinggi 9 cm",
+          "alt": "Gambar segitiga dengan alas 14 sentimeter dan garis tinggi 9 sentimeter."
+        }
       },
       {
         "id": "pm-014",
@@ -3223,7 +4181,15 @@ const SUBTESTS = [
         "a": 1.2,
         "b": 0.2,
         "c": 0.2,
-        "explanation": "Pasangan berjumlah 9 adalah (3,6), (4,5), (5,4), dan (6,3): 4 dari 36 hasil, sehingga peluangnya 4/36=1/9."
+        "explanation": "Pasangan berjumlah 9 adalah (3,6), (4,5), (5,4), dan (6,3): 4 dari 36 hasil, sehingga peluangnya 4/36=1/9.",
+        "visual": {
+          "type": "dice",
+          "mode": "sum",
+          "title": "Tabel jumlah mata dua dadu",
+          "target": 0,
+          "note": "Setiap sel adalah jumlah mata dadu pertama dan kedua.",
+          "alt": "Tabel 6 kali 6 jumlah mata dua dadu, dari 2 sampai 12."
+        }
       },
       {
         "id": "pm-015",
@@ -3243,7 +4209,16 @@ const SUBTESTS = [
         "a": 1.2,
         "b": 0.3,
         "c": 0.2,
-        "explanation": "Jika lebar l, panjangnya l+4 dan keliling 2(2l+4)=36 sehingga l=7 m dan panjang 11 m. Luasnya 7×11=77 m²."
+        "explanation": "Jika lebar l, panjangnya l+4 dan keliling 2(2l+4)=36 sehingga l=7 m dan panjang 11 m. Luasnya 7×11=77 m².",
+        "visual": {
+          "type": "shape",
+          "kind": "rect",
+          "title": "Kebun persegi panjang",
+          "top": "panjang = lebar + 4 m",
+          "side": "lebar",
+          "bottom": "keliling = 36 m",
+          "alt": "Gambar kebun persegi panjang dengan panjang sama dengan lebar ditambah 4 meter dan keliling 36 meter."
+        }
       },
       {
         "id": "pm-016",
@@ -3270,10 +4245,19 @@ const SUBTESTS = [
             "correct": false
           }
         ],
-        "a": 1.0,
+        "a": 1,
         "b": -0.4,
         "c": 0,
-        "explanation": "Luas 10×6=60 cm² dan keliling 2(10+6)=32 cm. Diagonalnya √(10²+6²)=√136≈11,66 cm, bukan 12 cm."
+        "explanation": "Luas 10×6=60 cm² dan keliling 2(10+6)=32 cm. Diagonalnya √(10²+6²)=√136≈11,66 cm, bukan 12 cm.",
+        "visual": {
+          "type": "shape",
+          "kind": "rect",
+          "title": "Persegi panjang 10 cm × 6 cm",
+          "top": "10 cm",
+          "side": "6 cm",
+          "diagonal": "diagonal",
+          "alt": "Gambar persegi panjang 10 kali 6 sentimeter dengan garis diagonal putus-putus."
+        }
       },
       {
         "id": "pm-017",
@@ -3293,7 +4277,18 @@ const SUBTESTS = [
         "a": 1.1,
         "b": -0.1,
         "c": 0.2,
-        "explanation": "Hari kedua: 1.250×1,20=1.500 orang. Hari ketiga turun 10% menjadi 1.500×0,90=1.350 orang."
+        "explanation": "Hari kedua: 1.250×1,20=1.500 orang. Hari ketiga turun 10% menjadi 1.500×0,90=1.350 orang.",
+        "visual": {
+          "type": "flow",
+          "title": "Jumlah pengunjung pameran",
+          "steps": [
+            "Hari 1: 1.250 orang",
+            "Hari 2: naik 20%",
+            "Hari 3: turun 10%",
+            "Hari 3 = ?"
+          ],
+          "alt": "Alur jumlah pengunjung pameran: hari pertama 1250 orang, hari kedua naik 20 persen, hari ketiga turun 10 persen."
+        }
       },
       {
         "id": "pm-018",
@@ -3330,7 +4325,16 @@ const SUBTESTS = [
         "a": 1.3,
         "b": 0.6,
         "c": 0.2,
-        "explanation": "Baris ke-12 berisi 18+11×3=51 kursi. Totalnya 12/2 × (18+51)=6×69=414 kursi."
+        "explanation": "Baris ke-12 berisi 18+11×3=51 kursi. Totalnya 12/2 × (18+51)=6×69=414 kursi.",
+        "visual": {
+          "type": "rows",
+          "title": "Susunan kursi aula (12 baris)",
+          "first": 18,
+          "step": 3,
+          "totalRows": 12,
+          "shown": 4,
+          "alt": "Diagram susunan kursi aula: baris pertama 18 kursi dan setiap baris berikutnya bertambah 3 kursi, sampai baris ke-12."
+        }
       },
       {
         "id": "pm-020",
@@ -3350,7 +4354,19 @@ const SUBTESTS = [
         "a": 1.4,
         "b": 0.8,
         "c": 0.2,
-        "explanation": "Ruang sampel dibatasi pada 18 siswa penyuka fisika, dan 10 di antaranya juga menyukai matematika. Peluangnya 10/18=5/9."
+        "explanation": "Ruang sampel dibatasi pada 18 siswa penyuka fisika, dan 10 di antaranya juga menyukai matematika. Peluangnya 10/18=5/9.",
+        "visual": {
+          "type": "venn",
+          "title": "Kegemaran 40 siswa",
+          "universe": "40 siswa",
+          "leftLabel": "Matematika",
+          "rightLabel": "Fisika",
+          "leftOnly": 14,
+          "both": 10,
+          "rightOnly": 8,
+          "note": "24 menyukai matematika · 18 menyukai fisika · 10 menyukai keduanya",
+          "alt": "Diagram Venn 40 siswa: 14 hanya menyukai matematika, 10 menyukai keduanya, 8 hanya menyukai fisika."
+        }
       }
     ]
   }

@@ -194,7 +194,8 @@ function renderPembahasan() {
         else key = (q.accept || [q.answer]).join(" / ");
         return `<details class="border border-slate-200 rounded-xl bg-white p-4">
           <summary class="font-semibold cursor-pointer">No. ${nomor} — ${esc(q.model || "-")}</summary>
-          <p class="text-sm text-slate-700 mt-3">${esc(q.stem)}</p>
+          <p class="text-sm text-slate-700 mt-3" style="white-space:pre-line">${esc(q.stem)}</p>
+          ${q.visual && window.renderQuestionVisual ? window.renderQuestionVisual(q.visual) : ""}
           <p class="text-sm mt-2"><b>Kunci:</b> ${esc(key)}</p>
           <p class="text-sm mt-1 bg-cream rounded-lg p-3">${esc(q.explanation || "-")}</p>
         </details>`;
@@ -251,6 +252,8 @@ function renderTest() {
   $("#subtestLabel").textContent = `${st.short} — ${st.name}`;
   $("#progressLabel").textContent = `Soal ${state.qIndex + 1} / ${currentQuestions().length}`;
   $("#questionStem").textContent = q.stem;
+  const visualBox = $("#questionVisual");
+  if (visualBox) visualBox.innerHTML = (q.visual && window.renderQuestionVisual) ? window.renderQuestionVisual(q.visual) : "";
   const defaultBadge = ({ mc: "Model 1 · Pilihan Ganda A–E", bool: "Model 2 · Benar / Salah", short: "Model 3 · Isian Singkat" })[q.type];
   $("#questionBadge").textContent = q.model || defaultBadge;
   renderTimer();

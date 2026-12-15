@@ -25,6 +25,16 @@
     .btn-dark:hover { background:#243a13; }
     .hidden { display:none !important; }
     button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible { outline:3px solid #8FA83A; outline-offset:2px; }
+    .qvisual{margin:0 0 1.1rem;background:#fff;border:1px solid #E5EAD2;border-radius:1rem;padding:.9rem .9rem .6rem;box-shadow:0 3px 14px rgba(15,27,7,.05)}
+    .qvisual svg{width:100%;height:auto;display:block}
+    .qvisual-title{font-weight:700;font-size:.95rem;color:#0F1B07;margin-bottom:.45rem}
+    .qvisual-caption{font-size:.82rem;color:#64748B;margin-top:.35rem}
+    .qvisual-tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+    .qvisual-table{width:100%;border-collapse:collapse;font-size:.92rem;min-width:280px}
+    .qvisual-table th,.qvisual-table td{border:1px solid #D9E2C0;padding:.5rem .65rem;text-align:left;vertical-align:top}
+    .qvisual-table thead th{background:#ECF0CF;color:#0F1B07}
+    .qvisual-table tbody th{background:#F8FAF2;font-weight:600}
+    @media (max-width:640px){.qvisual{padding:.7rem .55rem .45rem}.qvisual-title{font-size:.9rem}}
     @media (max-width:640px){
       header .btn{padding:.5rem .55rem;font-size:.78rem;white-space:nowrap}
       header nav{gap:.3rem}
@@ -128,7 +138,8 @@
             <span id="progressLabel" class="text-sm font-bold"></span>
             <span id="questionBadge" class="text-xs bg-cream px-3 py-1 rounded-full font-semibold"></span>
           </div>
-          <p id="questionStem" class="font-semibold text-lg leading-relaxed mb-5"></p>
+          <p id="questionStem" class="font-semibold text-lg leading-relaxed mb-5" style="white-space:pre-line"></p>
+          <div id="questionVisual"></div>
           <div id="questionBody" class="space-y-3"></div>
           <div class="flex gap-2 mt-6 test-actions">
             <button type="button" id="prevBtn" class="btn border border-slate-300">← Sebelumnya</button>
@@ -209,6 +220,7 @@
 
 </main>
 <script src="questions.js"></script>
+<script src="visuals.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
